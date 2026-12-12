@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T01:11:40.103860",
+  "generated_at": "2026-12-12T23:43:14.380965",
   "tournament": "FIFA World Cup 2026",
   "total_fixtures": 13,
   "total_value_bets": 0,
@@ -24,9 +24,9 @@
         "p_home_win": 0.4071,
         "p_draw": 0.3549,
         "p_away_win": 0.2379,
-        "p_over_2_5": 0.34488860035333635,
-        "p_under_2_5": 0.6551113996466637,
-        "p_over_3_5": 0.15753755331374802,
+        "p_over_2_5": 0.3448886003533363,
+        "p_under_2_5": 0.6551113996466638,
+        "p_over_3_5": 0.157537553313748,
         "p_btts": 0.4083,
         "p_no_btts": 0.5917,
         "most_likely_score": "1-1",
@@ -126,7 +126,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-12T01:11:40.010819",
+      "generated_at": "2026-12-12T23:43:14.334973",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -172,7 +172,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-12T01:11:40.013294",
+      "generated_at": "2026-12-12T23:43:14.336615",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -218,7 +218,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-12T01:11:40.013600",
+      "generated_at": "2026-12-12T23:43:14.336765",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -264,7 +264,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-12T01:11:40.013879",
+      "generated_at": "2026-12-12T23:43:14.336930",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -391,7 +391,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-12T01:11:40.031725",
+      "generated_at": "2026-12-12T23:43:14.345645",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -518,7 +518,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-12T01:11:40.049596",
+      "generated_at": "2026-12-12T23:43:14.354393",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -543,7 +543,7 @@
         "p_home_win": 0.5998,
         "p_draw": 0.2899,
         "p_away_win": 0.1103,
-        "p_over_2_5": 0.38173655230330455,
+        "p_over_2_5": 0.3817365523033045,
         "p_under_2_5": 0.6182634476966955,
         "p_over_3_5": 0.18390549617537127,
         "p_btts": 0.3603,
@@ -645,7 +645,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-12T01:11:40.067204",
+      "generated_at": "2026-12-12T23:43:14.362998",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -691,7 +691,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-12T01:11:40.067483",
+      "generated_at": "2026-12-12T23:43:14.363152",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -818,7 +818,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-12T01:11:40.085120",
+      "generated_at": "2026-12-12T23:43:14.371816",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
@@ -945,7 +945,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-12T01:11:40.102988",
+      "generated_at": "2026-12-12T23:43:14.380468",
       "market_odds": {},
       "confidence": "LOW",
       "bet_recommendation": "No value identified"
@@ -991,7 +991,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-12T01:11:40.103269",
+      "generated_at": "2026-12-12T23:43:14.380613",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -1037,7 +1037,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-12T01:11:40.103520",
+      "generated_at": "2026-12-12T23:43:14.380735",
       "market_odds": {},
       "confidence": "HIGH",
       "bet_recommendation": "No value identified"
@@ -1083,7 +1083,7 @@
       },
       "value_bets": [],
       "market_comparison": {},
-      "generated_at": "2026-12-12T01:11:40.103792",
+      "generated_at": "2026-12-12T23:43:14.380897",
       "market_odds": {},
       "confidence": "MEDIUM",
       "bet_recommendation": "No value identified"
